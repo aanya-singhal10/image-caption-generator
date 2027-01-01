@@ -2,7 +2,7 @@
  
 Generates a one-sentence description of a photo using a pretrained CNN and an LSTM decoder.
  
-**Live demo:** [add your streamlit.app link here]
+**Live demo:** (https://image-caption-generator-self-project-aanya-singhal.streamlit.app/)
  
 ![App screenshot](images/demo.png)
  
