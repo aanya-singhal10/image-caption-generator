@@ -1,5 +1,8 @@
 import streamlit as st
+import torch
+import torch.nn as nn
 from PIL import Image
+from torchvision.models import resnet50, ResNet50_Weights
 
 class Attention(nn.Module):
     def __init__(self, vocab):
