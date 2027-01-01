@@ -57,6 +57,7 @@ if file:
         sentence = [word2idx["start"]]
         for i in range(30):
             output = decoder(regions, torch.tensor([sentence]))
+            output[0, -1, word2idx["unk"]] = -1e9     # never pick unk
             number = output[0][-1].argmax().item()
             if idx2word[number] == "end":
                 break
