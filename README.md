@@ -4,7 +4,7 @@ Generates a one-sentence description of a photo using a pretrained CNN and an LS
  
 **Live demo:** (https://image-caption-generator-self-project-aanya-singhal.streamlit.app/)
  
-![App screenshot](images/demo.png)
+![App screenshot](demo.png)
  
 ## How it works
  
@@ -44,7 +44,7 @@ Attention raised BLEU-4 by about 8%, while BLEU-1 stayed about the same. This is
  
 Red areas received more attention while predicting each word.
  
-![Attention heatmaps](images/attention.png)
+![Attention heatmaps](attention.png)
  
 Here the model focuses on the grass for "field", but it mistakes a sheep for a white dog.
  
