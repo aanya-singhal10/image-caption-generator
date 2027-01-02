@@ -35,10 +35,10 @@ Greedy decoding on the 1,000 test images:
  
 | Model | BLEU-1 | BLEU-4 |
 |---|---|---|
-| ResNet50 + LSTM | 0.595 | 0.178 |
+| ResNet50 + LSTM | 0.579 | 0.171 |
 | ResNet50 + Attention + LSTM | 0.591 | **0.192** |
  
-Attention raised BLEU-4 by about 8%, while BLEU-1 stayed about the same. This is from one training run of each model.
+Attention raised BLEU-4 by about 12% and BLEU-1 by about 2%. This is from one training run of each model.
  
 ## Attention heatmaps
  
